@@ -1,1 +1,1 @@
-Welcome to the debuggig wiki!
+Welcome to the debugging wiki!
